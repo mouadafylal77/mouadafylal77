@@ -5,20 +5,28 @@
 <a href="mailto:afylalmouad@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-###  Master data enginnering and IA  Student @ FST Tangier
-*Looking  for an internship for my PFA(Projet de Fin Année ) for summer 2027 *
+### Master's Student in Data Engineering & AI @ FST Tangier
+*Seeking a **PFA (Projet de Fin d'Année) Internship** — Summer 2027*
+
 
 ---
 
-###  About Me
-*I am a Data Engineering and AI student at the Faculty of Sciences and Techniques of Tangier. I focus on creating automated data pipelines, building Machine Learning models to solve real-world problems, and leveraging the power of AI to optimize code efficiency*
-
-*  **Flagship Project:** **UniTime** – An AI-powered scheduling system developed with **Object-Oriented Programming (OOP)** in Python, utilizing FastAPI and Llama 3 (RAG).
-*  **Expertise:** Machine Learning (Decision Trees & Random Forests) and Data Structures in C.
-*  **Full-Stack:** Experience with Laravel, SQL, and Python.
+### About Me
+Exploring how data turns into real-world decisions. Currently building my foundations in **data pipelines**, **machine learning algorithms**, and **software architecture**—one project at a time, *driven by curiosity and a hands-on mindset*.
 
 ---
+---
 
+### Featured Projects
+
+#### Master's Projects
+* **[Academic Dropout Prediction](https://github.com/mouadafylal77/Academic-Drop-out-prediction-model)** — Multiclass classification and clustering study on the UCI student dropout dataset, implementing Decision Trees, Logistic Regression, Linear SVM, and K-Means from scratch using `NumPy` and `Pandas`.
+* **Web3 DApps (Sepolia Testnet)** — Decentralized applications built with `Solidity`, `Hardhat`, and `React/Vite`, including **[Urban Issue Registry](https://github.com/mouadafylal77/UrbanIssueRegistryDapp)** for tracking municipal problems on-chain and **[NFT Diploma Registry (ERC-721)](https://github.com/mouadafylal77/diploma-dapp)** for academic credential verification.
+* **[Auto MPG Fuel Efficiency Prediction](https://github.com/mouadafylal77/Auto_MPG_Project)** — Dual modeling workflow on vehicle fuel consumption using Support Vector Machines: **SVC** (linear and non-linear kernels) to classify consumption into three tiers (*low*, *medium*, *high*), and **SVR** to predict continuous MPG values.
+
+#### Licence Milestone
+* **[Communal Population Projection System (Licence PFE)](https://github.com/mouadafylal77/Projet-Fin-Etude-License-projection-de-population-au-region-TTA-au-Maroc)** — Time-series forecasting application projecting population growth across communes in the **Tanger-Tétouan-Al Hoceïma** region using Moroccan **RGPH** census data, `ARIMA`, and `Prophet`.
+  
 ###  Technical Arsenal
 
 | Category | Technologies |
@@ -30,5 +38,5 @@
 ---
 ---
 <p align="center">
-  <a href="mailto:mouadafylal77@gmail.com"> <b>Contacte-moi</b></a>
+  <a href="mailto:mouadafylal77@gmail.com"> <b>DM</b></a>
 </p>
